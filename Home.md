@@ -1,7 +1,7 @@
 Welcome. In here you will find guidelines on how to properly use the theme and make ports.
 
-[General]()
+[General](https://github.com/Mono-Code-Scheme/guidelines/wiki/General)
 
-[Terminal]()
+[Terminal](https://github.com/Mono-Code-Scheme/guidelines/wiki/Terminal)
 
-[Syntax Highlighting]()
+[Syntax Highlighting](https://github.com/Mono-Code-Scheme/guidelines/wiki/Syntax-Highlighting)
