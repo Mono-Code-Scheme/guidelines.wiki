@@ -1,9 +1,11 @@
-The terminal essentially has 8/16 colors. The bright and normal colors should be the same.
+The terminal essentially has 8/16 colors plus the background and foreground. The bright and normal colors should be the same.
 
 # Dark (Panther)
 
 |Color|Assigned Color|Preview|
 |--|--|--|
+|Background|N2|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/panther/n2.svg" width="80">|
+|Foreground|T0|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/panther/t0.svg" width="80">|
 |Black|N4|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/panther/n4.svg" width="80">|
 |Red|Red|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/panther/red.svg" width="80">|
 |Green|Green|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/panther/green.svg" width="80">|
@@ -17,6 +19,8 @@ The terminal essentially has 8/16 colors. The bright and normal colors should be
 
 |Color|Assigned Color|Preview|
 |--|--|--|
+|Background|N2|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/lynx/n2.svg" width="80">|
+|Foreground|T0|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/lynx/t0.svg" width="80">|
 |Black|T0|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/lynx/t0.svg" width="80">|
 |Red|Red|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/lynx/red.svg" width="80">|
 |Green|Green|<img src="https://raw.githubusercontent.com/Mono-Code-Scheme/assets/refs/heads/main/colors/lynx/green.svg" width="80">|
