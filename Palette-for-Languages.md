@@ -60,3 +60,9 @@ Pink,
 |get_lynx_palette()|List of `Color`|Returns a list of colors from the lynx palette|
 |get_panther_color(`ColorId`)|`Color`|Returns the color from the panther palette given a ColorId|
 |get_lynx_color(`ColorId`)|`Color`|Returns the color from the lynx palette given a ColorId|
+
+# Json
+Behind the scenes the color values should come directly from the Json on the [scheme repository](https://github.com/Mono-Code-Scheme/scheme/tree/main/scheme).
+
+# Example
+For a more practical example you can check out the [rust](https://github.com/Mono-Code-Scheme/scheme-rs) port.
